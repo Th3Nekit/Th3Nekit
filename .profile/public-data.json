@@ -1,11 +1,11 @@
 {
   "version": 1,
   "login": "Th3Nekit",
-  "capturedAt": "2026-11-30T15:26:02.702Z",
+  "capturedAt": "2026-12-01T22:37:05.811Z",
   "publicOnly": true,
   "statsPublicOnly": true,
   "data": {
-    "followers": 7,
+    "followers": 8,
     "languages": [
       [
         "Java",
@@ -32,12 +32,12 @@
         6272502
       ],
       [
-        "Kotlin",
-        5457384
-      ],
-      [
         "TypeScript",
         5044874
+      ],
+      [
+        "Kotlin",
+        4908294
       ],
       [
         "Rust",
