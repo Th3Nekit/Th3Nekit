@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "Th3Nekit",
-  "capturedAt": "2026-12-04T05:12:26.907Z",
+  "capturedAt": "2026-12-05T13:19:03.124Z",
   "publicOnly": true,
   "statsPublicOnly": true,
   "data": {
@@ -9,83 +9,83 @@
     "languages": [
       [
         "Java",
-        158859603
+        165828925
       ],
       [
         "C++",
-        92647268
+        127247117
       ],
       [
         "C",
-        43587040
-      ],
-      [
-        "Assembly",
-        12377654
-      ],
-      [
-        "Swift",
-        7349948
-      ],
-      [
-        "HTML",
-        6272502
-      ],
-      [
-        "TypeScript",
-        5044874
-      ],
-      [
-        "Kotlin",
-        4908294
+        29622863
       ],
       [
         "Rust",
-        4889213
+        22726190
+      ],
+      [
+        "Assembly",
+        12365367
+      ],
+      [
+        "Swift",
+        7438240
+      ],
+      [
+        "HTML",
+        6405740
+      ],
+      [
+        "TypeScript",
+        5184203
+      ],
+      [
+        "Kotlin",
+        4985841
       ],
       [
         "Go",
-        4459769
+        4570489
+      ],
+      [
+        "Objective-C++",
+        4098562
       ],
       [
         "Perl",
         3979496
       ],
       [
-        "Objective-C++",
-        3081792
-      ],
-      [
         "JavaScript",
-        2850539
+        3002870
       ],
       [
         "Python",
-        1341180
+        2133475
+      ],
+      [
+        "Objective-C",
+        931628
       ],
       [
         "CMake",
-        726742
+        729560
       ],
       [
         "Shell",
-        361272
+        499543
       ],
       [
         "Starlark",
-        360994
+        400157
       ],
       [
         "Makefile",
-        316296
+        317820
       ],
       [
         "NASL",
         303594
-      ],
-      [
-        "Objective-C",
-        244034
       ],
       [
         "PowerShell",
@@ -93,7 +93,7 @@
       ],
       [
         "GLSL",
-        160654
+        158481
       ],
       [
         "Raku",
@@ -101,11 +101,11 @@
       ],
       [
         "CSS",
-        37512
+        40001
       ],
       [
         "MATLAB",
-        31706
+        39851
       ],
       [
         "Just",
@@ -113,15 +113,39 @@
       ],
       [
         "Dockerfile",
-        13078
+        15023
+      ],
+      [
+        "AIDL",
+        4776
+      ],
+      [
+        "Eiffel",
+        2789
+      ],
+      [
+        "HLSL",
+        1893
+      ],
+      [
+        "XSLT",
+        1483
       ],
       [
         "Linker Script",
         1314
       ],
       [
+        "Jinja",
+        893
+      ],
+      [
         "Batchfile",
-        417
+        558
+      ],
+      [
+        "Roff",
+        154
       ]
     ],
     "pins": [
@@ -130,7 +154,7 @@
         "url": "https://github.com/Th3Nekit/Finegram",
         "text": "Finegram — клиент Telegram для Android на базе Cherrygram. Плагины, обход блокировок и настройки оформления.",
         "fork": false,
-        "stars": 24,
+        "stars": 26,
         "language": "Java",
         "topics": [
           "android",
@@ -244,7 +268,7 @@
         "url": "https://github.com/Th3Nekit/Finegram",
         "text": "Finegram — клиент Telegram для Android на базе Cherrygram. Плагины, обход блокировок и настройки оформления.",
         "fork": false,
-        "stars": 24,
+        "stars": 26,
         "language": "Java",
         "topics": [
           "android",
