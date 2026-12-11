@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "Th3Nekit",
-  "capturedAt": "2026-12-10T19:40:40.194Z",
+  "capturedAt": "2026-12-11T20:51:38.705Z",
   "publicOnly": true,
   "statsPublicOnly": true,
   "data": {
@@ -9,19 +9,19 @@
     "languages": [
       [
         "Java",
-        165828925
+        166321607
       ],
       [
         "C++",
-        127247117
+        127048905
       ],
       [
         "C",
-        29622863
+        29639411
       ],
       [
         "Rust",
-        22726190
+        22856713
       ],
       [
         "Assembly",
@@ -33,7 +33,7 @@
       ],
       [
         "HTML",
-        6405740
+        6400562
       ],
       [
         "TypeScript",
@@ -41,7 +41,7 @@
       ],
       [
         "Kotlin",
-        4985841
+        4994241
       ],
       [
         "Go",
@@ -61,7 +61,7 @@
       ],
       [
         "Python",
-        2133475
+        2143701
       ],
       [
         "Objective-C",
@@ -69,11 +69,11 @@
       ],
       [
         "CMake",
-        729560
+        723287
       ],
       [
         "Shell",
-        499543
+        498687
       ],
       [
         "Starlark",
@@ -236,7 +236,7 @@
         "url": "https://github.com/Th3Nekit/Socks5Hotspot",
         "text": "Share Wi-Fi hotspot through SOCKS5/VPN via sing-box + ICS on Windows",
         "fork": false,
-        "stars": 2,
+        "stars": 3,
         "language": "PowerShell",
         "topics": [],
         "visibility": "PUBLIC"
@@ -350,7 +350,7 @@
         "url": "https://github.com/Th3Nekit/Socks5Hotspot",
         "text": "Share Wi-Fi hotspot through SOCKS5/VPN via sing-box + ICS on Windows",
         "fork": false,
-        "stars": 2,
+        "stars": 3,
         "language": "PowerShell",
         "topics": [],
         "visibility": "PUBLIC"
