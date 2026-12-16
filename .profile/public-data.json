@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "Th3Nekit",
-  "capturedAt": "2026-12-14T20:51:39.009Z",
+  "capturedAt": "2026-12-16T00:21:15.621Z",
   "publicOnly": true,
   "statsPublicOnly": true,
   "data": {
@@ -36,12 +36,12 @@
         6400562
       ],
       [
-        "TypeScript",
-        5184203
+        "Kotlin",
+        5269102
       ],
       [
-        "Kotlin",
-        4994241
+        "TypeScript",
+        5184203
       ],
       [
         "Go",
