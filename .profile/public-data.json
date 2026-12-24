@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "Th3Nekit",
-  "capturedAt": "2026-12-23T11:28:00.522Z",
+  "capturedAt": "2026-12-24T11:28:00.117Z",
   "publicOnly": true,
   "statsPublicOnly": true,
   "data": {
@@ -9,15 +9,15 @@
     "languages": [
       [
         "Java",
-        166613110
+        166684414
       ],
       [
         "C++",
-        127048905
+        127049460
       ],
       [
         "C",
-        29639411
+        29639491
       ],
       [
         "Rust",
@@ -37,7 +37,7 @@
       ],
       [
         "Kotlin",
-        5275611
+        5281077
       ],
       [
         "TypeScript",
@@ -61,7 +61,7 @@
       ],
       [
         "Python",
-        2146673
+        2148870
       ],
       [
         "Objective-C",
@@ -154,7 +154,7 @@
         "url": "https://github.com/Th3Nekit/Finegram",
         "text": "Finegram — клиент Telegram для Android на базе Cherrygram. Плагины, обход блокировок и настройки оформления.",
         "fork": false,
-        "stars": 28,
+        "stars": 27,
         "language": "Java",
         "topics": [
           "android",
@@ -268,7 +268,7 @@
         "url": "https://github.com/Th3Nekit/Finegram",
         "text": "Finegram — клиент Telegram для Android на базе Cherrygram. Плагины, обход блокировок и настройки оформления.",
         "fork": false,
-        "stars": 28,
+        "stars": 27,
         "language": "Java",
         "topics": [
           "android",
