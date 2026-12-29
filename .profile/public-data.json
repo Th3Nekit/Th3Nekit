@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "Th3Nekit",
-  "capturedAt": "2026-12-28T13:04:40.726Z",
+  "capturedAt": "2026-12-29T12:31:18.495Z",
   "publicOnly": true,
   "statsPublicOnly": true,
   "data": {
@@ -9,7 +9,7 @@
     "languages": [
       [
         "Java",
-        166684414
+        167267740
       ],
       [
         "C++",
@@ -37,7 +37,7 @@
       ],
       [
         "Kotlin",
-        5281077
+        5299574
       ],
       [
         "TypeScript",
